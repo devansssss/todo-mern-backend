@@ -20,7 +20,7 @@ mongoose.connect(mongoUri)
 
 
 const cors = require('cors')
-app.use(cors({ origin: 'https://todo-meter-front.vercel.app' }))
+app.use(cors({ origin: 'https://todo-meteer.vercel.app/' }))
 
 
 app.get('/todos',protect ,async (req, res) => {
